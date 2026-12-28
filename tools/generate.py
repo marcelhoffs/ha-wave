@@ -51,6 +51,10 @@ THEMES = {
     'ocean': dict(title='Ocean wave', light='0369a1', dark='38bdf8', bgl='f0f5f7', bgd='040f16',
                   accl='0284c7', accd='7dd3fc', covl='0891b2', covd='bae6fd',
                   cl='Accent (ocean blue)', cd='Accent (soft ocean)', nl='sea-tinted', nd='deep sea-tinted'),
+    # near-black and near-white accents: the light secondary goes lighter and the dark one darker to stay distinct
+    'graphite': dict(title='Graphite wave', light='1e293b', dark='e2e8f0', bgl='f1f1f2', bgd='121315',
+                     accl='475569', accd='cbd5e1', covl='334155', covd='f8fafc',
+                     cl='Accent (graphite)', cd='Accent (soft graphite)', nl='slate-tinted', nd='deep slate-tinted'),
 }
 
 MODE_RE = re.compile(r'\s{4}(light|dark):')

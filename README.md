@@ -9,6 +9,7 @@ Themes for [Home Assistant](https://www.home-assistant.io/), each with a light a
 | **Emerald wave** | `#047857` | `#34d399` |
 | **Bordeaux wave** | `#7f1d3f` | `#e092ac` |
 | **Ocean wave** | `#0369a1` | `#38bdf8` |
+| **Graphite wave** | `#1e293b` | `#e2e8f0` |
 
 The palettes match the Wave style of [Anchor](https://github.com/marcelhoffs/anchor).
 
@@ -75,7 +76,7 @@ Copy `themes/wave_themes.yaml` into the `themes` folder of your Home Assistant c
 
 ## Regenerating the themes
 
-`src/purple_wave.yaml` is the hand-tuned source. The other themes are generated from it with Anchor's accent colours, and all five are written to `themes/wave_themes.yaml`:
+`src/purple_wave.yaml` is the hand-tuned source. The other themes are generated from it with Anchor's accent colours, and all six are written to `themes/wave_themes.yaml`:
 
 ```sh
 python tools/generate.py
